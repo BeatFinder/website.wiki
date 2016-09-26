@@ -1,5 +1,3 @@
-# Upload
-
 Below are the restrictions for Beatfinder's upload function.
 
 File extensions: 
