@@ -1,1 +1,1 @@
-More information coming soon.
+We do not currently offer any documentation for our API, but this might change in the future as we have plans on how to progress further with the website. Sending us messages regarding documentation will **not** speed the progress up.
